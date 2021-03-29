@@ -1,14 +1,14 @@
 # New Growth Plant Care App
 
-## User Authorization
+## - User Authorization
 **- A user can sign up securely and create a personalized profile with their USDA zone, avatar, and bio.**
 **- A user can login securely as well as logout easily.**
 
-## Plant Profiles
+## - Plant Profiles
 **- A user can start a plant profile for a plant that they have in their garden.**
 **- Add a plant with a picture and optional care details and scientific information.**
 
-## Care Entries 
+## - Care Entries 
 **- A user can create care entries on any of their plants.**
 **- These entries can include watering, fertilization, pruning, or any other plant-tending activities.**
 **- A user can include progress pics of their plants growth**
