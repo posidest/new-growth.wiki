@@ -1,7 +1,7 @@
 # New Growth Plant Care App
 
 ## User Authorization
-**-A user can sign up securely and create a personalized profile with their USDA zone, avatar, and bio.**
+**- A user can sign up securely and create a personalized profile with their USDA zone, avatar, and bio.**
 ** - A user can login securely as well as logout easily **
 
 ## Plant Profiles
