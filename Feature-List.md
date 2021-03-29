@@ -9,7 +9,8 @@
 Add a plant with a picture and optional care details and scientific information.
 
 ## Care Entries
-    - A user can create care entries on any of their plants. These entries can include watering, fertilization, pruning, or any other plant-tending activities.
+    - A user can create care entries on any of their plants. 
+    - These entries can include watering, fertilization, pruning, or any other plant-tending activities.
     - A user can include progress pics of their plants growth
 
 --------------------------------------------------------------------------------------------------------------------------------------------
