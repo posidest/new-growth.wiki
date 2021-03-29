@@ -10,7 +10,7 @@ Care entry form - '/plants/:id/tend'
 
 ***
 
-##API routes
+## API routes
 
 Login form - GET '/api/auth/login'  
 Login user - POST '/api/auth/login'  
