@@ -24,4 +24,4 @@ Care entry form - GET '/api/plants/:id/tend'
 Make care entry - POST '/api/plants:id/tend'  
 Delete a plant - DELETE '/api/plants:id'  
 Update a plant profile - PATCH '/api/plants:id'  
- 
+Preview photos on upload - POST '/api/images 
