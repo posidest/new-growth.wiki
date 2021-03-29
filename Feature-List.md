@@ -15,7 +15,7 @@
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
-##BONUS FEATURES
+## BONUS FEATURES
 ## Search by Plant Name
 **- A user can search for plants by plant name.**
 **- This will allow them to compare their care of a specific plant to other peoples care.**
