@@ -9,7 +9,7 @@
 **Add a plant with a picture and optional care details and scientific information.**
 
 ## - Care Entries 
-**A user can create care entries on any of their plants.**
+**A user can create care entries on any of their plants.**  
 **These entries can include watering, fertilization, pruning, or any other plant-tending activities.**
 **A user can include progress pics of their plants growth**
 
@@ -17,7 +17,7 @@
 
 ## BONUS FEATURES
 ## - Search by Plant Name
-**A user can search for plants by plant name.**
+**A user can search for plants by plant name.**  
 **This will allow them to compare their care of a specific plant to other peoples care.**
  
 ## - Friends
