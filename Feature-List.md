@@ -1,4 +1,4 @@
-# New Growth Plant Care App
+# New Growth Plant Care App MVPs
 
 ## - User Authorization
 **A user can sign up securely and create a personalized profile with their USDA zone, avatar, and bio.**  
