@@ -17,9 +17,9 @@
 
 ## BONUS FEATURES
 ## - Search by Plant Name
-** A user can search for plants by plant name.**
-** This will allow them to compare their care of a specific plant to other peoples care.**
+**A user can search for plants by plant name.**
+**This will allow them to compare their care of a specific plant to other peoples care.**
  
 ## - Friends
-** A user can befriend another user and follow their plant-tending activities.**
+**A user can befriend another user and follow their plant-tending activities.**
 
