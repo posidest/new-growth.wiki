@@ -12,10 +12,6 @@ Care entry form - '/plants/:id/tend'
 
 ## API routes
 
-Login form - GET '/api/auth/login'  
-Login user - POST '/api/auth/login'  
-Sign up form - GET '/api/auth/signup'  
-Sign up user - POST '/api/auth/signup'  
 User profile page - GET '/api/users/:id'
 Show a user's plants - GET '/api/plants/:user_id'  
 Individual plant page - GET '/api/plants/:plant_id'  
