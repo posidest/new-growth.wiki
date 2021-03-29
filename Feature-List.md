@@ -5,7 +5,8 @@
     - A user can login securely as well as logout easily
 
 ## Plant Profiles
-    - A user can start a plant profile for a plant that they have in their garden. Add a plant with a picture and optional care details and scientific information.
+    - A user can start a plant profile for a plant that they have in their garden. 
+Add a plant with a picture and optional care details and scientific information.
 
 ## Care Entries
     - A user can create care entries on any of their plants. These entries can include watering, fertilization, pruning, or any other plant-tending activities.
