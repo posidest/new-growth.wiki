@@ -5,7 +5,7 @@
 **A user can login securely as well as logout easily.**
 
 ## - Plant Profiles
-**A user can start a plant profile for a plant that they have in their garden.**
+**A user can start a plant profile for a plant that they have in their garden.**  
 **Add a plant with a picture and optional care details and scientific information.**
 
 ## - Care Entries 
