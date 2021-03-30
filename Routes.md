@@ -1,12 +1,12 @@
 ## FRONT END ROUTES
 
-### Login form  
+#### Login form  
 ``'/login'``  
   
-### Sign up form  
+#### Sign up form  
 ``'/signup'``  
    
-### User plants page  
+#### User plants page  
 ``'/users/:id'``  
   
 - Individual plant page  
