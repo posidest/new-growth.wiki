@@ -9,13 +9,13 @@
 #### User plants page  
 ``'/users/:id'``  
   
-- Individual plant page  
+#### Individual plant page  
 ``'/plants/:id'``  
   
-- New Plant form  
+#### New Plant form  
 ``'/plants/new'``  
 
-- Care entry form  
+#### Care entry form  
 ``'/plants/:id/tend'``
 
 
@@ -23,38 +23,38 @@
 
 ## API routes
 
-- User profile page  
+#### User profile page  
 GET ``'/api/users/<int:user_id>'``
   
-- Show a user's plants  
+#### Show a user's plants  
 GET ``'/api/plants/<int:user_id>'``
      
-- Individual plant page  
+#### Individual plant page  
 GET ``'/api/plants/<int:plant_id>'``
     
-- Add plant form  
+#### Add plant form  
 GET ``'/api/plants/new'`` 
  
-- Add a new plant  
+#### Add a new plant  
 POST ``'/api/plants/new'`` 
  
-- Show care entries for a plant  
+#### Show care entries for a plant  
 GET ``'/api/plants/<int:plant_id>/entries'``
     
-- Care entry form  
+#### Care entry form  
 GET ``'/api/plants/<int:plant_id>/tend'`` 
  
-- Make care entry  
+#### Make care entry  
 POST ``'/api/plants<int:plant_id>/tend'``  
 
-- Edit care entry  
+#### Edit care entry  
 PUT ``'/api/plants<int:plant_id>/tend'``  
 
-- Delete a plant  
+#### Delete a plant  
 DELETE ``'/api/plants<int:plant_id>'``  
 
-- Update a plant profile  
+#### Update a plant profile  
 PUT ``'/api/plants<int:plant_id>'``  
 
-- Preview photos on upload  
+#### Preview photos on upload  
 POST ``'/api/images'`` 
