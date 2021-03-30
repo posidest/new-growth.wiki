@@ -8,7 +8,7 @@
 #### Dashboard
 ``'/'``
 - When a user is logged in, the '/' route will take them to their personalized dashboard.
-- A user can see their personal information, their plants displayed in order by most recent entry with most recent pictures,and options to add a new plant. 
+- A user can see their personal information, their plants displayed in order by most recent entry with most recent pictures,and an option to add a new plant. 
 
 #### Login form  
 ``'/login'``  
