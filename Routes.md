@@ -35,7 +35,7 @@
 ``'/plants/new'``  
 - A logged in user can add a new plant to their collection. 
 - They can upload a photo and add a nickname for their plant.
-- There will be a drop-down menu of common plants to select as a plant profile.
+- There will be a drop-down menu of common plant types to select as a plant profile.
 
 #### Care entry form  
 ``'/plants/:id/tend'``
