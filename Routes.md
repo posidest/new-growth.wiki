@@ -1,11 +1,22 @@
 ## FRONT END ROUTES
 
-Login form - ``'/login'``  
-Sign up form - ``'/signup'``   
-User plants page - ``'/users/:id'``  
-Individual plant page - ``'/plants/:id'``  
-New Plant form - ``'/plants/new'``
-Care entry form - ``'/plants/:id/tend'``
+- Login form  
+``'/login'``  
+  
+- Sign up form  
+``'/signup'``  
+   
+- User plants page  
+``'/users/:id'``  
+  
+- Individual plant page  
+``'/plants/:id'``  
+  
+- New Plant form  
+``'/plants/new'``  
+
+- Care entry form  
+``'/plants/:id/tend'``
 
 
 ***
