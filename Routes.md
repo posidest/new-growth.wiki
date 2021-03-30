@@ -1,7 +1,7 @@
 ## FRONT END ROUTES
 
-Login form - '/login'  
-Sign up form - '/signup'   
+Login form - ``'/login'``  
+Sign up form - ``'/signup'``   
 User plants page - '/users/:id'  
 Individual plant page - '/plants/:id'  
 New Plant form - '/plants/new'
