@@ -12,16 +12,16 @@ Care entry form - ``'/plants/:id/tend'``
 
 ## API routes
 
-User profile page  
-GET ``'/api/users/<int:user_id>'
+- User profile page  
+GET ``'/api/users/<int:user_id>'``
   
-Show a user's plants  
-GET ``'/api/plants/<int:user_id>'
+- Show a user's plants  
+GET ``'/api/plants/<int:user_id>'``
      
-Individual plant page  
+- Individual plant page  
 GET ``'/api/plants/<int:plant_id>'``
     
-Add plant form  
+- Add plant form  
 GET ``'/api/plants/new'`` 
  
 Add a new plant  
