@@ -1,4 +1,4 @@
-## FRONT END ROUTES
+## Front End Routes
 
 #### Login form  
 ``'/login'``  
