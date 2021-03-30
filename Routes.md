@@ -23,4 +23,4 @@ Make care entry - POST '/api/plants<int:plant_id>/tend'
 Edit care entry - PUT '/api/plants<int:plant_id>/tend'  
 Delete a plant - DELETE '/api/plants<int:plant_id>'  
 Update a plant profile - PUT '/api/plants<int:plant_id>'  
-Preview photos on upload - POST ``'/api/images'`` 
+Preview photos on upload - POST # ``'/api/images'`` 
