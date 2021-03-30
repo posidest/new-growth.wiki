@@ -43,6 +43,15 @@
 - This care entry will include check boxes for watering, fertilizing, and an optional progress pic upload field. 
 - The care entry form will also include a location field. 
 
+#### Plant Profiles
+``'/plants/profile'``
+- A user can see a list of common plant profiles organized by family
+
+#### Individual Plant Profile 
+``'/plants/profile/:id'``
+- A user can view details of a single plant profile  
+
+
 ***
 
 ## API routes
