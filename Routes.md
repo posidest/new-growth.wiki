@@ -41,7 +41,7 @@
 ``'/plants/:id/tend'``
 - A logged in user can add a care entry to a plant that is their own.
 - This care entry will include check boxes for watering, fertilizing, and an optional progress pic upload field. 
-- The care entry form will also include a location field.
+- The care entry form will also include a location field. 
 
 ***
 
