@@ -40,7 +40,7 @@
 #### Care entry form  
 ``'/plants/:id/tend'``
 - A logged in user can add a care entry to a plant that is their own.
-- This care entry will include checkboxes for watering, fertilizing, and an optional progress pic upload field. 
+- This care entry will include check boxes for watering, fertilizing, and an optional progress pic upload field. 
 - The care entry form will also include a location field.
 
 ***
@@ -51,34 +51,34 @@
 GET ``'/api/users/<int:user_id>'``
   
 #### Show a user's plants  
-GET ``'/api/plants/<int:user_id>'``
+GET ``'/api/users/<int:user_id>/plants'``
      
 #### Individual plant page  
-GET ``'/api/plants/<int:plant_id>'``
-    
-#### Add plant form  
-GET ``'/api/plants/new'`` 
+GET ``'/api/users/<int:user_id>/plants/<int:plant_id>'``
+
+#### Individual plant profile  
+GET ``'/api/plants/<int:plant_id>'``  
  
 #### Add a new plant  
-POST ``'/api/plants/new'`` 
+POST ``'/api/users/<int:user_id>/plants/'`` 
  
 #### Show care entries for a plant  
-GET ``'/api/plants/<int:plant_id>/entries'``
-    
-#### Care entry form  
-GET ``'/api/plants/<int:plant_id>/tend'`` 
+GET ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``
  
 #### Make care entry  
-POST ``'/api/plants<int:plant_id>/tend'``  
+POST ``'/api/plants/<int:plant_id>/tend'``  
 
 #### Edit care entry  
 PUT ``'/api/plants<int:plant_id>/tend'``  
 
 #### Delete a plant  
-DELETE ``'/api/plants<int:plant_id>'``  
+DELETE ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
 
 #### Update a plant profile  
-PUT ``'/api/plants<int:plant_id>'``  
+PUT ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
 
 #### Preview photos on upload  
 POST ``'/api/images'`` 
+
+#### Preview avatar on upload  
+POST ``'/api/images/avatar'``
