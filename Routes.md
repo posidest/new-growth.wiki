@@ -66,15 +66,15 @@ POST ``'/api/users/<int:user_id>/plants/'``
 GET ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``
  
 #### Make care entry  
-POST ``'/api/plants/<int:plant_id>/tend'``  
+POST ``'/api/plants/<int:plant_id>/entries'``  
 
 #### Edit care entry  
-PUT ``'/api/plants<int:plant_id>/tend'``  
+PUT ``'/api/plants<int:plant_id>/entries/<int:entry_id>'``  
 
 #### Delete a plant  
 DELETE ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
 
-#### Update a plant profile  
+#### Update a plant  
 PUT ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
 
 #### Preview photos on upload  
