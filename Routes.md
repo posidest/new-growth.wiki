@@ -57,7 +57,10 @@ GET ``'/api/users/<int:user_id>/plants'``
 GET ``'/api/users/<int:user_id>/plants/<int:plant_id>'``
 
 #### Individual plant profile  
-GET ``'/api/plants/<int:plant_id>'``  
+GET ``'/api/plants/<int:plant_id>'``
+
+#### Plant Profiles  
+GET ``'/api/plants'``  
  
 #### Add a new plant  
 POST ``'/api/users/<int:user_id>/plants/'`` 
@@ -66,7 +69,7 @@ POST ``'/api/users/<int:user_id>/plants/'``
 GET ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``
  
 #### Make care entry  
-POST ``'/api/plants/<int:plant_id>/entries'``  
+POST ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``  
 
 #### Edit care entry  
 PUT ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries/<int:entry_id>'``  
