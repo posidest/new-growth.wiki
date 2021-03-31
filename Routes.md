@@ -63,7 +63,7 @@ GET ``'/api/users/<int:user_id>'``
 GET ``'/api/users/<int:user_id>/plants'``
      
 #### Individual plant page  
-GET ``'/api/users/<int:user_id>/plants/<int:plant_id>'``
+GET ``'/api/plants/<int:plant_id>'``
 
 #### Individual plant profile  
 GET ``'/api/plants/<int:plant_id>'``
@@ -75,19 +75,19 @@ GET ``'/api/plants'``
 POST ``'/api/users/<int:user_id>/plants/'`` 
  
 #### Show care entries for a plant  
-GET ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``
+GET ``'/api/plants/<int:plant_id>/entries'``
  
 #### Make care entry  
 POST ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``  
 
 #### Edit care entry  
-PUT ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries/<int:entry_id>'``  
+PUT ``'/api/users/plants/<int:plant_id>/entries/<int:entry_id>'``  
 
 #### Delete a plant  
-DELETE ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
+DELETE ``'/api/plants/<int:plant_id>'``  
 
 #### Update a plant  
-PUT ``'/api/users/<int:user_id>/plants/<int:plant_id>'``  
+PUT ``'/api/plants/<int:plant_id>'``  
 
 #### Preview photos on upload  
 POST ``'/api/images'`` 
