@@ -78,10 +78,10 @@ POST ``'/api/users/<int:user_id>/plants/'``
 GET ``'/api/plants/<int:plant_id>/entries'``
  
 #### Make care entry  
-POST ``'/api/users/<int:user_id>/plants/<int:plant_id>/entries'``  
+POST ``'/api/plants/<int:plant_id>/entries'``  
 
 #### Edit care entry  
-PUT ``'/api/users/plants/<int:plant_id>/entries/<int:entry_id>'``  
+PUT ``'/api/entries/<int:entry_id>'``  
 
 #### Delete a plant  
 DELETE ``'/api/plants/<int:plant_id>'``  
