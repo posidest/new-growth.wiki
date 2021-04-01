@@ -44,11 +44,11 @@
 - The care entry form will also include a location field. 
 
 #### Plant Profiles
-``'/plants/profile'``
+``'/profiles'``
 - A user can see a list of common plant profiles organized by family
 
 #### Individual Plant Profile 
-``'/plants/profile/:id'``
+``'/profiles/:id'``
 - A user can view details of a single plant profile  
 
 
