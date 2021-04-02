@@ -66,10 +66,10 @@ GET ``'/api/users/<int:user_id>/plants'``
 GET ``'/api/plants/<int:plant_id>'``
 
 #### Individual plant profile  
-GET ``'/api/plants/<int:plant_id>'``
+GET ``'/api/profiles/<int:plant_id>'``
 
 #### Plant Profiles  
-GET ``'/api/plants'``  
+GET ``'/api/profiles'``  
  
 #### Add a new plant  
 POST ``'/api/users/<int:user_id>/plants/'`` 
